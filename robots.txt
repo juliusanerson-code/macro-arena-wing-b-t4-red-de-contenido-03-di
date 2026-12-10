@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://macro-arena-wing-b-t4-red-de-contenido-03-di.pages.dev/sitemap.xml
